@@ -1,0 +1,11 @@
+# Ignore HTML, CSS, JS files from language statistics
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+
+# Ignore typical frontend folders
+static/* linguist-detectable=false
+templates/* linguist-detectable=false
+
+# Ensure Python files are counted
+*.py linguist-detectable=true
