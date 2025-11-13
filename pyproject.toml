@@ -1,0 +1,26 @@
+[project]
+name = "multimodal-rag-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "fastapi>=0.119.0",
+    "groq>=0.32.0",
+    "imageio>=2.37.0",
+    "imageio-ffmpeg>=0.6.0",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.31",
+    "langchain-huggingface>=0.3.1",
+    "moviepy==2.0.0",
+    "openai>=2.3.0",
+    "openai-whisper>=20250625",
+    "opencv-python-headless>=4.12.0.88",
+    "pydantic>=2.12.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.1.1",
+    "streamlit>=1.50.0",
+    "uvicorn>=0.37.0",
+]
